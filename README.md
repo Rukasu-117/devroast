@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# devroast
 
-## Getting Started
+`devroast` is a playful web app where you paste code and get it roasted.
 
-First, run the development server:
+The project is being built during NLW, Rocketseat's event, following the classes from the event as the product takes shape lesson by lesson.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## What you can expect
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- a homepage focused on pasting code and triggering roast mode
+- a terminal-inspired code preview with syntax highlighting
+- a shame leaderboard preview with the worst code examples
+- a reusable UI component library that supports the product interface
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Current state
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+At this stage, the experience is static and centered on product design, reusable components, and the overall feel of the app.
 
-## Learn More
+## Main pages
 
-To learn more about Next.js, take a look at the following resources:
+- `/` - product homepage
+- `/components` - UI component gallery
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Why it exists
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`devroast` mixes humor, developer culture, and product design into a fun experience for exploring code feedback in a more memorable way.
 
-## Deploy on Vercel
+## Built during NLW
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This repository is part of the app created during the NLW event by Rocketseat, based on the lessons presented throughout the event.
